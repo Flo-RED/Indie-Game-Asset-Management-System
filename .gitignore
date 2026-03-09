@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+venv/
+.venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the local database (others should generate their own)
+*.db
+
+# Ignore VS Code settings
+.vscode/
