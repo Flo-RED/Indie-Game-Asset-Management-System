@@ -11,3 +11,5 @@ School project
 3. Run the generator.py to generate values
 
 4. Done, run main.py
+
+<img width="319" height="242" alt="image" src="https://github.com/user-attachments/assets/083dc4ef-233f-421d-b1e6-045362df166a" />
